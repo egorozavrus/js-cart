@@ -1,0 +1,92 @@
+body {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #f4f6f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.cart-container {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  width: 350px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 24px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  width: 100%;
+  margin-bottom: 10px;
+}
+button:active {
+  transform: scale(0.98);
+}
+
+.btn-add {
+  background-color: #0d6efd;
+  color: white;
+}
+.btn-add:hover {
+  background-color: #0b5ed7;
+}
+
+/* Pusty koszyk */
+.cart-empty .emoji {
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+.cart-empty p {
+  color: #7f8c8d;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.btn-buy, .btn-order {
+  background-color: #198754;
+  color: white;
+}
+.btn-buy:hover, .btn-order:hover {
+  background-color: #157347;
+}
+
+.btn-clear {
+  background-color: #dc3545;
+  color: white;
+}
+.btn-clear:hover {
+  background-color: #bb2d3b;
+}
+
+/* Lista produktów */
+.products-list {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+  margin-bottom: 25px;
+}
+.products-list li {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+  color: #333;
+  font-size: 16px;
+}
+
+.hidden {
+  display: none !important;
+}

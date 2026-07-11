@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Koszyk zakupowy JS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cart-container">
+        <h1>🛒 Twój Koszyk</h1>
+        <button class="btn-add">➕ Dodaj losowy produkt</button>
+        <hr style="margin: 15px 0; border: 0; border-top: 1px dashed #ccc;">
+
+        <div class="cart-empty hidden">
+            <div class="emoji">😢</div>
+            <p>Twój koszyk jest pusty</p>
+            <button class="btn-buy">Zacznij zakupy</button>
+        </div>
+
+        <div class="cart-products">
+            <ul class="products-list"></ul>
+
+            <div class="cart-actions">
+                <button class="btn-order"></button>
+                <button class="btn-clear"></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
